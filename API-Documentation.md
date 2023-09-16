@@ -205,6 +205,63 @@ This endpoint is used to delete a specific debt using its ID.
 
 **Response**
 
+# OpenAI Router Documentation
+
+This document outlines the usage of the endpoints that are integrated into the OpenAI Router. There are two routes that are created for different versions of the GPT models - `gpt4` and `gpt3`. 
+
+## End Point 1: `/gpt4`
+This endpoint will provide you with the response from the GPT-4 chatbot.
+
+#### Request Type: POST
+
+#### Predictor Input:
+- `prompt`: Contains the opening text sent by the system. This could be a brief description for the tasks to be performed.
+- `input`: The user's question or reply to the prompt text.
+
+#### Output:
+The API will return the content provided by the GPT-4 model.
+
+#### Example Usage:
+
+`POST /gpt4`
+```
+{
+ "prompt": "Translate the following English text to French:",
+ "input": "Hello, how are you?"
+}
+```
+
+## End Point 2: `/gpt3`
+This endpoint will provide you with the response from the GPT-3.5-turbo chatbot.
+
+#### Request Type: POST
+
+#### Predictor Input:
+- `prompt`: Contains the opening text sent by the system. This again is a brief description for the tasks to be performed.
+- `input`: The user's question or reply to the prompt text.
+
+#### Output:
+This API will return the content that is provided by the GPT-3.5-turbo model.
+
+#### Example Usage:
+
+`POST /gpt3`
+```
+{
+ "prompt": "Translate the following English text to Spanish:",
+ "input": "Hello, how are you?"
+}
+```
+
+## Error Handling:
+For both the `/gpt4` and `/gpt3`, if the server or the model encounters an error, this error will be logged into the console for debugging.
+
+## Concluding Note:
+
+Please ensure that your OpenAI API key is stored safely in your `.env` file and that the names are correctly referenced.
+
+The `gpt4Model` is currently a placeholder as at the time of writing this, GPT-4 was yet to be released. Replace "gpt-4" with the correct model name once available.
+
 - The data of the debt that was deleted.
 
 Should you encounter any issues or require deeper clarification regarding these endpoints, please feel free to reach out.
