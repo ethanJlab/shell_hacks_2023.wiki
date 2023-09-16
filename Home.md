@@ -24,6 +24,7 @@ Our goal is to empower users with the tools, insights, and confidence to manage 
 ## Setup Instructions
 
 # Follow these steps to get our project up and running on your local environment:
+Please note that each will be running on a separate port so these should be done in different terminals.
 
 ### Running the database
 Navigate to the directory 
