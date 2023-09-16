@@ -23,11 +23,31 @@ Our application offers features such as:
 Our goal is to empower users with the tools, insights, and confidence to manage their finances effectively. Whether you're an experienced investor or just starting out, our application promises to be a reliable companion on your financial journey.
 ## Setup Instructions
 
-Follow these steps to get our project up and running on your local environment:
+# Follow these steps to get our project up and running on your local environment:
 
-1. Clone the repository: `git clone https://github.com/<username>/<repository-name>.git`
-2. Navigate to the project folder: `cd <repository-name>`
-3. Install dependencies: `<insert command here>`
+### Running the database
+Navigate to the directory 
+```
+../shellhacks2023/pocketbase_0.18.6
+```
+run the command
+```
+./pocketbase serve
+```
+The app should run on ```localhost:8090```
+
+### Running the backend server
+Navigate to the directory
+```
+../shellhacks2023/backend
+```
+run the command
+```
+npm i
+npm start
+```
+The app should run on ```localhost:5000```
+
 
 ## Usage
 
