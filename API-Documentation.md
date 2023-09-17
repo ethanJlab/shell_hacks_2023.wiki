@@ -260,8 +260,5 @@ For both the `/gpt4` and `/gpt3`, if the server or the model encounters an error
 
 Please ensure that your OpenAI API key is stored safely in your `.env` file and that the names are correctly referenced.
 
-The `gpt4Model` is currently a placeholder as at the time of writing this, GPT-4 was yet to be released. Replace "gpt-4" with the correct model name once available.
-
-- The data of the debt that was deleted.
 
 Should you encounter any issues or require deeper clarification regarding these endpoints, please feel free to reach out.
